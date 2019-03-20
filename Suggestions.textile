@@ -1,4 +1,4 @@
-in order to get tholos to work
+<pre><code>in order to get tholos to work
 some notes about setting tholos
 from top dir issued tree command
 .
@@ -13,4 +13,4 @@ from top dir issued tree command
         └── terraform.tfstate
 
 params and plans dirs needs to be created
-and empty env.tfvars and plan.tfplan
+and empty env.tfvars and plan.tfplan</code></pre>
