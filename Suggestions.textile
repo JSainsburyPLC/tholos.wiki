@@ -7,9 +7,9 @@ from top dir issued tree command
     └── test
         ├── main.tf
         ├── params
-        │   └── env.tfvars
+        │   └── env.tfvars
         ├── plans
-        │   └── plan.tfplan
+        │   └── plan.tfplan
         └── terraform.tfstate
 
 params and plans dirs needs to be created
