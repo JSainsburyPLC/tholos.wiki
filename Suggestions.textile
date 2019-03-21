@@ -1,7 +1,6 @@
-<pre><code>in order to get tholos to work
+in order to get tholos to work
 some notes about setting tholos
-from top dir issued tree command
-.
+from top dir(PROJECT_NAME) issued tree command<pre><code>.
 ├── project.yaml
 └── test-dev
     └── test
@@ -11,6 +10,17 @@ from top dir issued tree command
         ├── plans
         │   └── plan.tfplan
         └── terraform.tfstate
+</code></pre>params and plans dirs needs to be created
+and empty env.tfvars and plan.tfplan
+project.ymal:
+<pre><code>---
 
-params and plans dirs needs to be created
-and empty env.tfvars and plan.tfplan</code></pre>
+project: PROJECT_NAME
+region: eu-west-1
+encrypt-s3-state: true
+accounts:
+  test-dev:
+    profile: default
+    account_id: ACCOUNT_ID
+    roam-role: ROLE_NAME
+</code></pre>
